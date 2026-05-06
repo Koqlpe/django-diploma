@@ -1,0 +1,51 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# База данных
+*.sqlite3
+*.db
+
+# Переменные окружения
+.env
+.env.local
+.env.production
+
+# Логи
+*.log
+*.log.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Миграции (опционально — некоторые хранят, я рекомендую хранить)
+# Если хочешь хранить миграции — закомментируй следующие строки:
+# apps/*/migrations/0*.py
+# !apps/*/migrations/__init__.py
+
+# Django
+*.pyc
+staticfiles/
+media/
+
+# Настройки с секретами
+settings_local.py
+local_settings.py
